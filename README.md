@@ -133,6 +133,14 @@ pytest -v
 - [verify-citations-action](https://github.com/lewis-hue/verify-citations-action) - GitHub Action to audit pull request bibliographies
 - [awesome-verifiable-research-ai](https://github.com/lewis-hue/awesome-verifiable-research-ai) - Curated directory of verifiable research AI tools
 
+## MCP Directory Listing
+
+Explore this server on [Glama MCP Servers](https://glama.ai/mcp/servers/@lewis-hue/the-eye-citation-mcp) to browse its tool schemas, check server metadata, or test calls online with the [MCP Inspector](https://glama.ai/mcp/inspector).
+
+<a href="https://glama.ai/mcp/servers/@lewis-hue/the-eye-citation-mcp">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@lewis-hue/the-eye-citation-mcp/badge" alt="the-eye-citation-mcp MCP server" />
+</a>
+
 ## License
 
 [MIT](./LICENSE)
