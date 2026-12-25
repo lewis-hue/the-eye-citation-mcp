@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+title: "the-eye-citation-mcp: Zero-Key Model Context Protocol Server for Live DOI Verification and Citation Formatting"
+message: "If you use this MCP server in academic workflows, AI agent pipelines, or citation audits, please cite it using the metadata below."
+type: software
+version: "0.1.0"
+date-released: "2026-12-25"
+license: MIT
+authors:
+  - family-names: Muguna
+    given-names: Lewis
+    affiliation: Anagum AI
+repository-code: "https://github.com/lewis-hue/the-eye-citation-mcp"
+url: "https://app.anagumai.com/free-tools/citation-verifier"
+keywords:
+  - mcp
+  - mcp-server
+  - model-context-protocol
+  - citations
+  - doi
+  - academic-writing
+  - research
+  - ai-agents
+  - crossref
+  - openalex
