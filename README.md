@@ -1,5 +1,7 @@
 # the-eye-citation-mcp
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-lewis-hue-the-eye-citation-mcp-6175b1b4/badge.svg)](https://www.tensorblock.co/mcp/servers/github-lewis-hue-the-eye-citation-mcp-6175b1b4)
+
 Zero-key, zero-dependency **Model Context Protocol (MCP)** server for live academic citation verification, retraction checking, manuscript auditing, and citation formatting via **Crossref** and **OpenAlex**.
 
 Built for **Claude Desktop**, **Cursor**, **Windsurf**, **VS Code**, and **Antigravity** so AI writing assistants and research agents can verify every DOI before citing it.
